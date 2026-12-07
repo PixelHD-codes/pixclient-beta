@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pixclient",
+  "version": "${version}",
+  "name": "PIX CLIENT v2.2 (26.3)",
+  "description": "Pix Client v2.2 fuer Minecraft 26.3 (SDL3 Input): Ultra Pass (Full Self Fighting Normal/Unauffaellig mit Soft-Block-Abbau, Velocity-Lead, Anti-Combo & Lava-Ausweichen), Multi-Person Squad-Hunt (/team 2-5+ Spieler mit 360-Einkreisung, Live-Spotter, Split-Rollen & Shield-Burst), /hunt mit Namensvorschlaegen, PixVault-2.2 & Minigames.",
+  "authors": [
+    "PixelHD-Codes",
+    "Pix Client"
+  ],
+  "license": "MIT",
+  "icon": "assets/pixclient/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.example.pixclient.PixClientMod"
+    ]
+  },
+  "mixins": [
+    "pixclient.mixins.json"
+  ],
+  "custom": {
+    "modmenu": {
+      "badges": [
+        "client"
+      ]
+    }
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

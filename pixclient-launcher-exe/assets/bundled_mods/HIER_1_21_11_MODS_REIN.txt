@@ -1,0 +1,8 @@
+Die vier 26.2 / 26.3 Client-JARs (v2.0-26.2, v2.1-26.2, v2.2-26.2 und v2.2-26.3)
+werden von GitHub Actions automatisch aus mods_src/ gebaut und hier hinein gepackt!
+
+Optional fuer die aelteren 1.21.11-Versionen:
+Lege einfach deine bereits gebauten 1.21.11-JARs hier ab (vor dem Build):
+- v1.8-1.21.11.jar
+- v2.0-1.21.11.jar
+Dann sind wirklich ALLE 6 Versionen fest in der PixClientLauncher.exe integriert!

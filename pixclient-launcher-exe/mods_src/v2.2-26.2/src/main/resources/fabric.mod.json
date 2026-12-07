@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pixhack",
+  "version": "${version}",
+  "name": "PIX HACK v2.2 (26.2)",
+  "description": "PixHack v2.2 fuer Minecraft 26.2: Ultra Pass (Full Self Fighting Normal/Unauffaellig mit Soft-Block-Abbau, Velocity-Lead, Anti-Combo & Lava-Ausweichen), Multi-Person Squad-Hunt (/team 2-5+ Spieler mit 360-Einkreisung, Live-Spotter, Split-Rollen & Shield-Burst), /hunt mit Namensvorschlaegen, PixVault-2.2 & Minigames.",
+  "authors": [
+    "PixelHD-Codes",
+    "PixHack"
+  ],
+  "license": "MIT",
+  "icon": "assets/pixhack/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.example.pixhack.PixHackClient"
+    ]
+  },
+  "mixins": [
+    "pixhack.mixins.json"
+  ],
+  "custom": {
+    "modmenu": {
+      "badges": [
+        "client"
+      ]
+    }
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

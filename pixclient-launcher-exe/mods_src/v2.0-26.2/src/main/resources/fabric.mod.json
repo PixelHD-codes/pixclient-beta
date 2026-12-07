@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pixhack",
+  "version": "${version}",
+  "name": "PIX HACK v2.0 (26.2)",
+  "description": "PixHack v2.0 fuer Minecraft 26.2: Ultra Pass (Full Self Fighting & Auto-Lava), Smart-KillAura, 50ms ShieldBreak, Freecam, Visual X-Ray, 48m Radar, PixVault-2.0 & Minigames (SwordKing Normal/Long, Schneeballschlacht).",
+  "authors": [
+    "PixelHD-Codes",
+    "PixHack"
+  ],
+  "license": "MIT",
+  "icon": "assets/pixhack/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.example.pixhack.PixHackClient"
+    ]
+  },
+  "mixins": [
+    "pixhack.mixins.json"
+  ],
+  "custom": {
+    "modmenu": {
+      "badges": [
+        "client"
+      ]
+    }
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
